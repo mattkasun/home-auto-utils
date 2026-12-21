@@ -4,7 +4,7 @@ go 1.26
 
 require (
 	github.com/RedisTimeSeries/redistimeseries-go v1.4.4
-	github.com/eclipse/paho.mqtt.golang v1.5.1
+	github.com/eclipse/paho.mqtt.golang v1.5.2
 	github.com/go-redis/redis/v8 v8.11.5
 	github.com/showwin/speedtest-go v1.8.3
 	github.com/wcharczuk/go-chart v2.0.1+incompatible
@@ -22,5 +22,5 @@ require (
 	github.com/stretchr/testify v1.10.0 // indirect
 	golang.org/x/image v0.41.0 // indirect
 	golang.org/x/net v0.55.0 // indirect
-	golang.org/x/sync v0.17.0 // indirect
+	golang.org/x/sync v0.19.0 // indirect
 )
